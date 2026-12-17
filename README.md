@@ -39,7 +39,7 @@ This project moves from individual daily readings to **district-level environmen
 
 ### Ten districts with the highest average PM2.5
 
-1. Rajshahi · 2. Naogaon · 3. Chuadanga · 4. Meherpur · 5. Nawabganj · 6. Bogra · 7. Natore · 8. Joypurhat · 9. Jhenaidah · 10. Dinajpur
+Ranked from highest: **Rajshahi** · Naogaon · Chuadanga · Meherpur · Nawabganj · Bogra · Natore · Joypurhat · Jhenaidah · Dinajpur
 
 All ten are in the higher-pollution cluster, and all lie in the **west and north-west** of the country. Dhaka is not among them, which suggests that high particulate pollution is a broader regional pattern and not only a capital-city problem.
 
